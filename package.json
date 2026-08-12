@@ -1,0 +1,54 @@
+{
+  "name": "super-support-agent",
+  "version": "1.0.0",
+  "description": "Enterprise intelligent customer-service Agent with order support, refund workflows, RAG, human escalation and security guardrails.",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "tsx src/web/server.ts",
+    "dev": "tsx src/web/server.ts",
+    "web": "tsx src/web/server.ts",
+    "cli": "tsx src/index.ts",
+    "continue": "tsx src/index.ts --continue",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "pnpm typecheck && pnpm test"
+  },
+  "keywords": [
+    "agent",
+    "customer-service",
+    "ai-sdk",
+    "mcp",
+    "rag",
+    "typescript",
+    "llm"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.9.0",
+      "onFail": "download"
+    }
+  },
+  "type": "module",
+  "dependencies": {
+    "@ai-sdk/openai": "^4.0.27",
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "ai": "^7.0.48",
+    "better-sqlite3": "^13.0.3",
+    "dotenv": "^17.4.2",
+    "sqlite-vec": "^0.1.9"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^26.1.2",
+    "tsx": "^4.23.5",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.10"
+  }
+}
